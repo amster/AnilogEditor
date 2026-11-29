@@ -8,7 +8,7 @@ There is no support. Use at your own risk! :)
 
 # Usage
 
-1. Install Node: https://nodejs.org/en/download/ 
+1. Install Node.js 22.22.2+ or 24.15.0+: https://nodejs.org/en/download/
 2. Install Yarn: https://yarnpkg.com/getting-started/install 
 3. Install dependencies: run `yarn install`
 4. Launch the web app: `yarn start`
