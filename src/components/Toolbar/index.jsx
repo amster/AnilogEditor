@@ -113,7 +113,7 @@ const Toolbar = props => (
     <div className="Toolbar-title">
       <img
         className="Toolbar-logo"
-        src="/logo-128.png"
+        src={`${import.meta.env.BASE_URL}logo-128.png`}
         alt="ANILOG Editor logo"
       />
       <span className="Toolbar-title-label" title="ANILOG Editor">
