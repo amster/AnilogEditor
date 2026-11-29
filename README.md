@@ -15,5 +15,5 @@ There is no support. Use at your own risk! :)
 
 ---
 
-Copyright (c) 2018-2020 by Sequence Mediaworks
+Copyright (c) 2018-2026 by Sequence Mediaworks
 Licensed under GPLv3
